@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Engineering using Snowflakes | RootPromptNext Learning</title>
+<meta name="description" content="The 14-module Snowflake Data Engineering curriculum covers platform architecture, SQL, ingestion, CDC, orchestration, modeling, Python and PySpark, security, governance, performance, FinOps, operations, integration, migration, and recovery.">
+<link rel="canonical" href="https://rootpromptnext.com/data-engineering-using-snowflakes.html">
+<link rel="stylesheet" href="styles.css"><script defer src="site.js"></script>
+</head>
+<body><div data-site-header></div><main id="main">
+<section class="page-hero"><div class="wrap">
+<div class="crumb"><a href="index.html">Home</a> / <a href="courses.html">Courses</a> / Data Engineering using Snowflakes</div>
+<span class="eyebrow">Course curriculum</span><h1>Data Engineering using Snowflakes</h1>
+<p class="lead">A comprehensive, architect-oriented curriculum covering Snowflake fundamentals, engineering implementation, security, operations, and advanced capabilities.</p>
+<div class="course-meta"><span class="pill">14 curriculum modules</span><span class="pill">Snowflake Data Engineering</span><span class="pill">Hands-on implementation</span></div>
+<a class="btn" href="contact.html#register">Register your interest →</a>
+</div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><div><span class="eyebrow">Curriculum</span><h2>Data Engineering using Snowflakes Syllabus</h2></div><p>Expand each module to review its topics and learning priority.</p></div>
+<div class="syllabus">
+<details class="module" open><summary>01 · Snowflake Fundamentals &amp; Architecture <small>Core</small></summary><ul>
+<li><strong>Snowflake introduction:</strong> use cases, editions, supported clouds and regions, comparisons with traditional databases and other cloud platforms, AI Data Cloud, workloads, and key platform components.</li>
+<li><strong>Architecture:</strong> storage, compute, and cloud services layers; compute/storage separation; shared-data multi-cluster architecture; micro-partitions, columnar compression, metadata, pruning, clustering, caching, and query processing lifecycle.</li>
+<li><strong>Virtual warehouses:</strong> create, size, resize, suspend, and resume; Standard and Snowpark-optimized warehouses; single- and multi-cluster configurations; scale up/out; auto-suspend/resume; workload isolation, concurrency, queuing, and resource utilization.</li>
+<li><strong>Account and environment setup:</strong> trial account, Snowsight, worksheets, workspaces, account setup and identifiers; regions, users, roles, databases, schemas, session context, parameters, SHOW and DESCRIBE; INFORMATION_SCHEMA and ACCOUNT_USAGE; Snowflake CLI and development tools; DEV, TEST, UAT, and PROD strategies.</li>
+</ul></details>
+<details class="module" open><summary>02 · Snowflake SQL, Data Types &amp; Database Objects <small>Core</small></summary><ul>
+<li><strong>SQL language:</strong> DDL, DML, DQL, DCL, transaction control, joins, subqueries, CTEs, recursive CTEs, aggregations, window functions, QUALIFY, PIVOT/UNPIVOT, grouping sets, ROLLUP, CUBE, set operators, MERGE, multi-table INSERT, UPDATE, DELETE, TRUNCATE, concurrency, isolation, implicit/explicit commits, dates, regex, TRY_CAST, NULL handling, ASOF JOIN, and dynamic SQL.</li>
+<li><strong>Types and conversions:</strong> numeric, string, boolean, binary, date and time; TIMESTAMP_NTZ/LTZ/TZ and time zones; VARIANT, OBJECT, ARRAY, GEOGRAPHY, GEOMETRY, VECTOR; casting, precision, rounding, collation, and interoperability.</li>
+<li><strong>Object types:</strong> databases, schemas, tables, views, materialized and secure views; permanent, transient, temporary, external, hybrid, dynamic, and Iceberg tables; sequences, defaults, identity columns, constraints, stages, file formats, streams, pipes, tasks, procedures, and functions.</li>
+<li><strong>Data lifecycle:</strong> Time Travel, UNDROP, AT/BEFORE query, retention, Fail-safe, zero-copy cloning, storage implications, ownership, dependencies, and object change impact.</li>
+</ul></details>
+<details class="module"><summary>03 · Data Loading, Ingestion &amp; Unloading <small>Core</small></summary><ul>
+<li><strong>Ingestion patterns:</strong> full and incremental loads, CDC, batch versus streaming, push/pull ingestion, ETL versus ELT, file/API/database/event ingestion, and source-to-target mapping.</li>
+<li><strong>Stages and formats:</strong> user, table, named internal, external stages, and storage integrations; CSV, TSV, JSON, Parquet, Avro, ORC, XML; delimiters, headers, quoting, NULLs, encoding, compression, format options, PUT/GET/LIST/REMOVE, stage paths, patterns, and metadata.</li>
+<li><strong>Bulk loading:</strong> COPY INTO table, transforms during load, column mapping, MATCH_BY_COLUMN_NAME, INFER_SCHEMA, schema evolution, ON_ERROR, VALIDATION_MODE, VALIDATE, LOAD_HISTORY, COPY_HISTORY, FORCE, file metadata, replay, reload, parallelism, sizing, performance, and error investigation.</li>
+<li><strong>Production file handling:</strong> duplicate, missing, empty, corrupt, partial, and late files; file identity, checksums, manifests, idempotency, replay, restart, backfill, quarantine, archive, reconciliation, and file-level audit tables.</li>
+<li><strong>Continuous ingestion:</strong> Snowpipe auto-ingest, manual refresh, REST API, monitoring and errors; Snowpipe Streaming, offsets, latency; Kafka connector, Openflow, and connector-based patterns.</li>
+<li><strong>Unloading:</strong> COPY INTO locations, internal/external destinations, partitioning, output formats, compression, size, encryption, headers, SINGLE, OVERWRITE, and export reconciliation.</li>
+</ul></details>
+<details class="module"><summary>04 · Data Transformation, CDC &amp; Incremental Processing <small>Core</small></summary><ul>
+<li><strong>Transformations:</strong> raw, staging, and curated layers; cleansing, standardization, deduplication with ROW_NUMBER/QUALIFY, lookup, enrichment, aggregation, surrogate keys, business logic, derived measures, and transaction boundaries.</li>
+<li><strong>Incremental strategies:</strong> full refresh versus incremental; watermarks and overlap windows; date, timestamp, sequence, and hash-based change detection; MERGE UPSERT, delete-and-insert, snapshot comparison, soft/hard deletes, tombstones, late updates, backfills, and historical corrections.</li>
+<li><strong>Streams and CDC:</strong> source log-based CDC and Snowflake Streams; standard, append-only, and insert-only streams; supported object types; INSERT/UPDATE/DELETE representation, offsets, staleness, atomic consumption, MERGE, stream-driven task patterns, ordering, retries, duplicates, and recovery.</li>
+<li><strong>Reliability:</strong> idempotent loads, delivery semantics, correctness guarantees, checkpoints, retries, reprocessing, recovery, reconciliation, schema-version changes, testing, and auditability.</li>
+</ul></details>
+<details class="module"><summary>05 · Data Pipeline Engineering &amp; Orchestration <small>Core</small></summary><ul>
+<li><strong>Tasks:</strong> scheduled and serverless tasks, CRON and time zones, task graphs, predecessors, conditions, dependencies, retry behavior, failure handling, timeouts, auto-suspension, task histories, graph versions, observability, and deployment.</li>
+<li><strong>Dynamic Tables:</strong> target lag, refresh policies and modes, incremental versus full refresh, limitations, diagnostics, refresh chaining, and choosing Dynamic Tables versus Streams + Tasks versus Materialized Views.</li>
+<li><strong>Procedures and functions:</strong> SQL and Python procedures; Snowflake Scripting; variables, control flow, loops, cursors, exception handling, EXECUTE IMMEDIATE, safe dynamic SQL and parameters; UDFs, UDTFs, and reusable business functions.</li>
+<li><strong>Metadata-driven framework:</strong> configuration, metadata, control, watermark, and file manifest tables; run/batch IDs, logging, auditing, errors, reconciliation, parameter-driven procedures and mappings; dependencies, restarts, reruns, backfills, state transitions, validation, controls, and framework design.</li>
+<li><strong>External orchestration and dbt:</strong> dbt sources, seeds, snapshots, materializations, incremental models, and tests; Airflow DAGs and schedulers; API/Python orchestrators, event-driven workflows, concurrency, dependency coordination, deployment, and failure management.</li>
+</ul></details>
+<details class="module"><summary>06 · Semi-Structured &amp; Unstructured Data Processing <small>Core</small></summary><ul>
+<li><strong>Semi-structured foundations:</strong> JSON, XML, Avro, ORC, Parquet; VARIANT, OBJECT, ARRAY; PARSE_JSON, TRY_PARSE_JSON, JSON paths, nested fields, FLATTEN, LATERAL FLATTEN, array/object operations, SQL NULL versus JSON null, conversions, and schema evolution.</li>
+<li><strong>Advanced semi-structured design:</strong> nested-array expansion and reconstruction, relational versus VARIANT design, extraction strategies, schema discovery, inconsistent structures, drift, and performance.</li>
+<li><strong>Unstructured processing:</strong> PDF, image, audio, and text files in stages; directory tables, metadata, scoped file URLs; Snowpark/Python document processing and extraction; AI document functions, classification, and permission design.</li>
+</ul></details>
+<details class="module"><summary>07 · Data Warehousing &amp; Data Modeling in Snowflake <small>Core</small></summary><ul>
+<li><strong>Architectural foundations:</strong> OLTP versus OLAP; DWH, mart, lake, and lakehouse; Kimball versus Inmon; medallion architecture; source-aligned versus business-aligned modeling.</li>
+<li><strong>Dimensional modeling:</strong> facts, dimensions, business/surrogate keys, explicit grain; star/snowflake schemas; transactional, periodic, and accumulating facts; conformed, role-playing, junk, and degenerate dimensions; SCD Types 0–6; many-to-many bridges, hierarchies, dates, early/late-arriving facts, and historical reporting.</li>
+<li><strong>Enterprise and physical modeling:</strong> conceptual, logical, and physical models; ERD and cardinality; normalization, denormalization, constraints, joins; source-to-target maps, data contracts, semantic layer; Data Vault hubs, links, and satellites; lifecycle, backfills, restatements, and model validation.</li>
+</ul></details>
+<details class="module"><summary>08 · Snowpark, Python, PySpark &amp; Programmatic Development <small>Core + Advanced</small></summary><ul>
+<li><strong>Python foundations:</strong> collections, functions, classes, modules, reusable programming, file I/O, CSV/JSON, exceptions, logging, virtual environments, packages, configuration, tests, REST APIs, authentication, pagination, and retries.</li>
+<li><strong>PySpark foundations:</strong> Spark driver/executor architecture, partitions and DAGs; DataFrame transformations/actions and lazy execution; joins, windows, SQL, shuffles, caching, partitioning; CSV/JSON/Parquet input/output, performance, and error handling; Spark-to-Snowflake connector and interoperability.</li>
+<li><strong>Snowpark:</strong> execution model and Python DataFrame API; selections, filters, joins, aggregates, transformations; Python procedures, Python UDFs, package deployment; notebooks, dependencies, debugging, execution environments; Snowpark versus SQL versus PySpark design decisions.</li>
+<li><strong>Programmatic platform access:</strong> Snowflake Connector, SQL API, REST APIs, Python APIs; authentication, connection pooling, secure credentials; Snowpark-optimized compute, Container Services; testing, packaging, code organization, and deployment.</li>
+</ul></details>
+<details class="module"><summary>09 · Security, Authentication &amp; Access Control <small>Core</small></summary><ul>
+<li><strong>Role and grant design:</strong> DAC, RBAC, user-based access control, least privilege; system, account, custom and database roles; role hierarchy; secondary roles, GRANT/REVOKE, future grants, managed access schemas, ownership transfer, functional roles, separation of duties.</li>
+<li><strong>Authentication:</strong> passwords, MFA, key-pair authentication and rotation; SSO/SAML, SCIM provisioning, OAuth, token access; authentication policies, service identities, and credential handling.</li>
+<li><strong>Network and encryption:</strong> network policies, network rules, private connectivity; TLS and at-rest encryption; key management; external access integrations; stage and API access protection.</li>
+<li><strong>Security operations:</strong> login/access history, privilege review, investigations; Trust Center, security posture, and exposure controls.</li>
+</ul></details>
+<details class="module"><summary>10 · Data Governance, Privacy &amp; Data Quality <small>Core + Advanced</small></summary><ul>
+<li><strong>Governance policies:</strong> tags, classification, masking and conditional masking; row access, aggregation, projection, and join policies; secure views, policy propagation, data-sharing governance; sensitive data lifecycle and compliance-oriented design.</li>
+<li><strong>Metadata and lineage:</strong> technical/business metadata and object documentation; object dependencies, lineage, impact analysis, access history; catalog integration and Horizon Catalog concepts.</li>
+<li><strong>Data quality:</strong> completeness, uniqueness, accuracy, validity, consistency, timeliness; NULL, duplicate, schema, range, format, referential, and business-rule checks; Data Metric Functions and custom frameworks; profiling, threshold/severity design, anomaly identification, reject/quarantine workflows, reconciliation, scorecards, and SLAs.</li>
+</ul></details>
+<details class="module"><summary>11 · Performance &amp; Query Optimization <small>Core</small></summary><ul>
+<li><strong>Query diagnostics:</strong> Query Profile, execution operators, Query History; scans, joins, sorting, aggregations, skew; pruning, result/metadata/warehouse caches; memory spill, queuing, concurrency, and bottleneck analysis.</li>
+<li><strong>Optimization features:</strong> clustering keys, automatic clustering, clustering depth; Search Optimization Service and access paths; materialized views and Query Acceleration Service; warehouse resizing, scaling, and workload isolation.</li>
+<li><strong>Pipeline/query tuning:</strong> filter pushdown, column projection, SQL restructuring; join strategy, intermediate tables, CTE trade-offs; MERGE tuning, batch sizing, parallelism, bulk-load performance; baselines, benchmarking, and regression tracking.</li>
+</ul></details>
+<details class="module"><summary>12 · Cost Optimization &amp; FinOps <small>Core</small></summary><ul>
+<li><strong>Cost model:</strong> compute credits, storage, cloud services, serverless charges; transfer/replication and feature-specific billing.</li>
+<li><strong>Cost controls:</strong> auto-suspend/resume, warehouse sizing and schedules; scaling/workload-isolation trade-offs; resource monitors, budgets, alerts, and limits.</li>
+<li><strong>FinOps analytics:</strong> WAREHOUSE_METERING_HISTORY and QUERY_ATTRIBUTION_HISTORY; ACCOUNT_USAGE/organization usage and attribution; daily/monthly dashboards, budgets, anomaly detection; retention, storage optimization, and cost-versus-performance choices.</li>
+</ul></details>
+<details class="module"><summary>13 · Monitoring, Logging, Auditing &amp; Production Operations <small>Core</small></summary><ul>
+<li><strong>Observability:</strong> query, task, pipe, and Dynamic Table histories; stream status/staleness, ACCOUNT_USAGE, INFORMATION_SCHEMA; event tables, metrics, structured logs, tracing, alerting, notifications, and service-level monitoring.</li>
+<li><strong>Audit design:</strong> run IDs, control IDs, batch start/end and duration; source/stage/target counts, inserts, updates, deletes, rejects; watermarks, file manifests, error code/message traceability; source-to-target reconciliation and audit completeness.</li>
+<li><strong>Production reliability:</strong> retry/backoff, checkpointing, idempotency, replay; late data, backfills, operational dependencies, failure recovery; quarantine/dead-letter patterns, escalation, runbooks, incident response, RCA, support handover, DR drills, capacity planning, performance testing, and deployment verification.</li>
+</ul></details>
+<details class="module"><summary>14 · Data Sharing, Integration, Migration &amp; Disaster Recovery <small>Advanced</small></summary><ul>
+<li><strong>Sharing and collaboration:</strong> Secure Data Sharing, providers, consumers and permissions; Direct Shares, listings, Marketplace and Reader Accounts; secure views, cross-account and cross-region sharing; Clean Rooms and governance considerations.</li>
+<li><strong>Interoperability:</strong> ODBC/JDBC, Python Connector, Spark Connector; Power BI/Tableau, SQL API, external functions; dbt, Airflow, Kafka, and Openflow integration architecture.</li>
+<li><strong>Migration:</strong> SQL Server, Oracle, Redshift, and other migration patterns; SnowConvert and SQL/schema conversion; historical migration plus change capture and cutover; reconciliation, rollback, performance comparison.</li>
+<li><strong>Recovery and continuity:</strong> Time Travel, Fail-safe, cloning and recovery boundaries; database/account replication, failover groups and failback; RPO/RTO, cross-region planning, and resilience testing.</li>
+</ul></details>
+</div>
+<div class="content"><div class="callout">Hands-on work can use internal stages, Snowflake sample databases where available, locally produced files, Python APIs, and SQL-based synthetic datasets. Individual projects bring together ingestion, incremental logic, modeling, data quality, security, auditability, failure recovery, and cost/performance assessment.</div></div>
+</div></section>
+<section class="section soft"><div class="wrap"><div class="trainer-feature"><div><span class="eyebrow">Course instructor</span><p class="lead">Practice Manager &amp; Principal Consultant</p></div></div></div></section>
+</main><div data-site-footer></div></body></html>
