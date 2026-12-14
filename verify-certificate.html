@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verify a Certificate | RootPromptNext Learning</title>
+<meta name="description" content="Verify a RootPromptNext Learning course certificate online.">
+<link rel="canonical" href="https://rootpromptnext.com/verify-certificate.html">
+<link rel="stylesheet" href="styles.css?v=certificates-1"><script defer src="site.js?v=certificates-1"></script><script defer src="certificate-verify.js?v=1"></script>
+<style>
+.verify-card{max-width:780px;margin:auto}.verify-card form{display:grid;gap:10px}.verify-card label{font-weight:700;font-size:14px;margin-top:8px}.verify-card textarea{width:100%;min-height:130px;border:1px solid #cbd5e2;border-radius:10px;padding:12px;font:13px/1.5 ui-monospace,monospace;resize:vertical}.verify-card input[type=file]{font:inherit}.status-box{margin-top:18px;padding:14px 16px;border-radius:12px;font-weight:700}.status-box.verified{background:#e5f7f2;color:#12684f}.status-box.not-verified{background:#fff0ef;color:#9c3028}.certificate-details{display:grid;grid-template-columns:minmax(130px, .35fr) 1fr;gap:7px 14px;margin:18px 0}.certificate-details dt{font-weight:750;color:#435066}.certificate-details dd{margin:0;overflow-wrap:anywhere}.form-note{margin-top:18px}
+</style>
+</head>
+<body><div data-site-header></div><main id="main">
+<section class="page-hero"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> / Certificate verification</div><span class="eyebrow">Credential verification</span><h1>Verify a certificate</h1><p class="lead">Check that a RootPromptNext Learning certificate was signed by us and that its details have not been changed.</p></div></section>
+<section class="section"><div class="wrap"><section class="form-card verify-card">
+<h2>Check certificate</h2><p>Paste the signed credential token or upload the credential JSON file provided with the certificate.</p>
+<form id="verify-form"><label for="credential">Signed credential</label><textarea id="credential" name="credential" rows="5" autocomplete="off" spellcheck="false" placeholder="Paste the credential token here"></textarea><label for="credential-file">Or choose a credential file</label><input id="credential-file" type="file" accept=".json,.txt,application/json,text/plain"><button class="btn" type="submit">Verify certificate</button></form>
+<div id="verify-status" class="status-box" role="status" aria-live="polite" hidden></div>
+<dl id="certificate-details" class="certificate-details" hidden></dl>
+<p class="form-note">Verification runs in your browser. The certificate details are not sent to a database or stored by this page.</p>
+</section></div></section>
+</main><div data-site-footer></div></body></html>

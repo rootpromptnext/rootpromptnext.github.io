@@ -40,3 +40,19 @@ The content follows the supplied requirements and source copy. No testimonials o
 
 
 The course schedule is available at schedule.html and covers October 2026 through January 2028. Enrollment enquiries open WhatsApp for +91 842 121 8824.
+
+## Course certificates without a database
+
+Certificates use an Ed25519 signature. The public verification key is published as `certificate-public-key.json`; the unencrypted private signing key stays in the local, git-ignored `certificates/private-signing-key.pem` file. Generate a key pair once:
+
+```sh
+node tools/generate-certificate-key.mjs
+```
+
+Anyone with the private key can issue certificates, so protect the local computer and keep a secure offline backup. Never commit, upload, or share the key. To issue a certificate:
+
+```sh
+node tools/issue-certificate.mjs "Student name" "Course name" YYYY-MM-DD
+```
+
+The tool creates a printable HTML certificate and a companion signed credential JSON under the ignored `certificates/issued/` folder. Open the HTML file and print/save it as PDF, then give the student both the PDF and JSON file. The student or a verifier can upload the JSON at `verify-certificate.html` or use the certificate's verification link. Signature checks happen in the browser; there is no certificate database. The current design does not track revocations, so a certificate remains verifiable unless its signing key is replaced or a static revocation mechanism is added.

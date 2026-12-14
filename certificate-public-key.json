@@ -1,0 +1,8 @@
+{
+  "kid": "rpn-ed25519-1",
+  "key": {
+    "kty": "OKP",
+    "crv": "Ed25519",
+    "x": "kr3shPgPqU1eUhTaBa7RAYXJHJl9JM_1UO9Mn7qzgbI"
+  }
+}

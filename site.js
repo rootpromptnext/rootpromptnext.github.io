@@ -1,6 +1,6 @@
 const waBase='https://wa.me/918421218824';
 const waContact=`${waBase}?text=${encodeURIComponent('Hello, I would like to contact RootPromptNext Learning.')}`;
-const navItems=[['Home','index.html'],['About','about.html'],['Courses','courses.html'],['Schedule','schedule.html'],['Services','services.html'],['Contact','contact.html']];
+const navItems=[['Home','index.html'],['About','about.html'],['Courses','courses.html'],['Schedule','schedule.html'],['Services','services.html'],['Verify Certificate','verify-certificate.html'],['Contact','contact.html']];
 const trainers=[
  {id:'prayag',name:'Prayag Sangode',role:'Senior Technical Architect',image:'assets/trainers/prayag.jpg',linkedin:'https://www.linkedin.com/in/prayag-sangode-41737318/',courses:['DevOps BootCamp','DevOps Infrastructure Foundation','DevOps Application Deployment']},
  {id:'dinesh',name:'Dinesh M. Bhoyar',role:'Senior Technical Architect | Engineering Leader',image:'assets/trainers/dinesh.jpg',linkedin:'https://www.linkedin.com/in/dinesh-m-bhoyar/',courses:['Go Lang','Python']},
