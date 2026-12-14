@@ -62,3 +62,9 @@ The printable certificate uses the RootPromptNext logo. The certificate page and
 ```sh
 node tools/render-certificate.mjs certificates/issued/<id>.credential.json
 ```
+
+To correct the course title on an existing certificate, update and re-sign its credential with the local private key:
+
+```sh
+node tools/update-certificate-course.mjs certificates/issued/<id>.credential.json "Correct course title"
+```
