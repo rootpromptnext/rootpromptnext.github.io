@@ -38,3 +38,4 @@ mkdirSync(outDir, { recursive: true });
 writeFileSync(resolve(outDir, `${id}.credential.json`), `${JSON.stringify({ format: 'rpn-signed-certificate-v1', token }, null, 2)}\n`, { flag: 'wx' });
 writeFileSync(resolve(outDir, `${id}.html`), renderCertificateHtml(payload, token), { flag: 'wx' });
 console.log(`Created ${id}.html and ${id}.credential.json in ${outDir}`);
+console.log(`Student link: https://rootpromptnext.com/verify-certificate.html#${token}`);

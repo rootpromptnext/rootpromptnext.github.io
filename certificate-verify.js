@@ -6,6 +6,8 @@ const details = document.querySelector('#certificate-details');
 const shareOptions = document.querySelector('#share-options');
 const shareMessage = document.querySelector('#share-message');
 const shareUrlField = document.querySelector('#share-url');
+const printableCertificate = document.querySelector('#printable-certificate');
+const downloadButton = document.querySelector('#download-certificate');
 
 function decodeBase64Url(value) {
   const base64 = value.replace(/-/g, '+').replace(/_/g, '/');
@@ -90,6 +92,8 @@ function configureSharing(claims, token) {
 
 async function verify(token) {
   details.hidden = true;
+  printableCertificate.hidden = true;
+  downloadButton.hidden = true;
   statusBox.hidden = true;
   const parts = token.trim().split('.');
   if (parts.length !== 3 || parts.some(part => !part)) throw new Error('This credential is incomplete or unreadable.');
@@ -117,6 +121,11 @@ async function verify(token) {
   if (!valid) throw new Error('The signature is invalid. The certificate may have been altered or was not issued by RootPromptNext.');
   showStatus('Verified: the signature is valid and the signed details are unchanged.', true);
   showClaims(claims);
+  document.querySelector('#print-student').textContent = claims.recipient;
+  document.querySelector('#print-course').textContent = claims.course;
+  document.querySelector('#print-meta').textContent = 'Completion date: ' + claims.completedOn + ' · Certificate ID: ' + claims.credentialId;
+  printableCertificate.hidden = false;
+  downloadButton.hidden = false;
   configureSharing(claims, token.trim());
 }
 
@@ -154,3 +163,5 @@ if (linkToken) {
   tokenField.value = linkToken;
   verify(linkToken).catch(error => showStatus(error instanceof Error ? error.message : 'Unable to verify this certificate.'));
 }
+
+downloadButton.addEventListener('click', () => window.print());
