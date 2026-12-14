@@ -56,3 +56,9 @@ node tools/issue-certificate.mjs "Student name" "Course name" YYYY-MM-DD
 ```
 
 The tool creates a printable HTML certificate and a companion signed credential JSON under the ignored `certificates/issued/` folder. Open the HTML file and print/save it as PDF, then give the student both the PDF and JSON file. The student or a verifier can upload the JSON at `verify-certificate.html` or use the certificate's verification link. Signature checks happen in the browser; there is no certificate database. The current design does not track revocations, so a certificate remains verifiable unless its signing key is replaced or a static revocation mechanism is added.
+
+The printable certificate uses the RootPromptNext logo. The certificate page and online verifier include LinkedIn, Facebook, and WhatsApp sharing links. Instagram uses the device share menu when available and otherwise copies the verification link for pasting into Instagram. To refresh a certificate's appearance after changing this template, use its existing credential JSON; this preserves its signed certificate ID and signature:
+
+```sh
+node tools/render-certificate.mjs certificates/issued/<id>.credential.json
+```
